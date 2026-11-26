@@ -1,1 +1,6 @@
-hello i am new 
+#include <stdio.h>
+int main()
+{
+    printf("Hello");
+    return 0;
+}
